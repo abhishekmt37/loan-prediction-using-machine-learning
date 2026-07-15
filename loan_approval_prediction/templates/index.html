@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+AI Loan Approval
+</title>
+<link rel="stylesheet"
+href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+<div class="card">
+<h1>
+🏦 AI Loan Predictor
+</h1>
+<p>
+Machine Learning Based Loan Approval System
+</p>
+<form action="/predict"
+method="POST">
+<label>Gender</label>
+
+<select name="Gender">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<label>Married</label>
+<select name="Married">
+<option>Yes</option>
+<option>No</option>
+</select>
+
+<label>Dependents</label>
+<select name="Dependents">
+<option>0</option>
+<option>1</option>
+<option>2</option>
+<option>3+</option>
+</select>
+
+<label>Education</label>
+<select name="Education">
+<option>Graduate</option>
+<option>Not Graduate</option>
+</select>
+
+<label>Self Employed</label>
+<select name="Self_Employed">
+<option>Yes</option>
+<option>No</option>
+</select>
+
+<input 
+name="ApplicantIncome"
+placeholder="Applicant Income"
+type="number"
+required>
+
+<input
+name="CoapplicantIncome"
+placeholder="Coapplicant Income"
+type="number"
+required>
+
+<input
+name="LoanAmount"
+placeholder="Loan Amount"
+type="number"
+required>
+
+<input
+name="Loan_Amount_Term"
+placeholder="Loan Term"
+type="number"
+required>
+
+<label>
+Credit History
+</label>
+<select name="Credit_History">
+<option>1</option>
+<option>0</option>
+</select>
+
+<label>
+Property Area
+</label>
+<select name="Property_Area">
+<option>
+Urban
+</option>
+<option>
+Semiurban
+</option>
+<option>
+Rural
+</option>
+</select>
+
+<button>
+Predict Loan
+</button>
+
+</form>
+</div>
+</div>
+</body>
+</html>
